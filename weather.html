@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>हवामान अंदाज</title>
+    <link rel="stylesheet" href="weather.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <main class="main-content">
+            <header class="header">
+                <input type="text" placeholder="शहर शोधा..." class="search-bar" id="search-bar">
+                <div class="current-weather">
+                    <div class="weather-info">
+                        <h2 class="city-name">Sangli</h2>
+                        <p class="weather-desc">निरभ्र आकाश</p>
+                        <h1 class="temp-value">31°</h1>
+                        <p class="humidity">हवेतील दमटपणा: 50%</p>
+                    </div>
+                    <div class="weather-icon">☀️</div>
+                </div>
+            </header>
+
+            <!-- आजचा तासानुसार अंदाज -->
+            <section class="hourly-forecast">
+                <h3>आजचा अंदाज</h3>
+                <div class="hourly-cards">
+                    <div class="hour-card"><p>6:00 AM</p><p>☀️ 25°</p></div>
+                    <div class="hour-card"><p>9:00 AM</p><p>⛅ 28°</p></div>
+                    <div class="hour-card active-card"><p>12:00 PM</p><p>☀️ 33°</p></div>
+                    <div class="hour-card"><p>3:00 PM</p><p>☀️ 34°</p></div>
+                    <div class="hour-card"><p>6:00 PM</p><p>🌙 32°</p></div>
+                    <div class="hour-card"><p>9:00 PM</p><p>🌙 30°</p></div>
+                </div>
+            </section>
+
+            <!-- हवेची स्थिती -->
+            <section class="air-conditions">
+                <div class="section-title">
+                    <h3>हवेची स्थिती</h3>
+                    <button class="see-more">अधिक पहा</button>
+                </div>
+                <div class="conditions-grid">
+                    <div class="condition-item"><p>Real Feel</p><h4 class="feels-like">38°</h4></div>
+                    <div class="condition-item"><p>Wind</p><h4 class="wind-speed">0.2 km/h</h4></div>
+                    <div class="condition-item"><p>Chance of rain</p><h4 class="rain-chance">0%</h4></div>
+                    <div class="condition-item"><p>UV Index</p><h4>3</h4></div>
+                </div>
+            </section>
+
+            <!-- ७ दिवसांचा अंदाज -->
+            <section class="weekly-forecast">
+                <h3>७ दिवसांचा अंदाज</h3>
+                <div class="weekly-list">
+                    <div class="day-row"><span>Today</span><span>☀️ Sunny</span><span>36 / 22</span></div>
+                    <div class="day-row"><span>Tue</span><span>☀️ Sunny</span><span>37 / 21</span></div>
+                    <div class="day-row"><span>Wed</span><span>☀️ Sunny</span><span>37 / 21</span></div>
+                    <div class="day-row"><span>Thu</span><span>☁️ Cloudy</span><span>37 / 21</span></div>
+                    <div class="day-row"><span>Fri</span><span>☁️ Cloudy</span><span>37 / 21</span></div>
+                    <div class="day-row"><span>Sat</span><span>🌧️ Rainy</span><span>37 / 21</span></div>
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

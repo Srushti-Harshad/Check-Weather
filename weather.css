@@ -1,0 +1,18 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+body { background: #0b0e14; color: white; }
+.dashboard-container { max-width: 900px; margin: auto; padding: 20px; }
+.search-bar { width: 100%; padding: 12px 20px; border-radius: 12px; border: none; background: #20293a; color: white; font-size: 16px; outline: none; }
+.current-weather { display: flex; justify-content: space-between; align-items: center; margin: 30px 0; }
+.weather-info h2 { font-size: 28px; }
+.temp-value { font-size: 64px; font-weight: 600; }
+.weather-icon { font-size: 80px; }
+section { background: #20293a; padding: 20px; border-radius: 20px; margin-bottom: 20px; }
+.hourly-cards { display: flex; gap: 15px; overflow-x: auto; margin-top: 10px; }
+.hour-card { background: #2a3447; padding: 15px; border-radius: 15px; text-align: center; min-width: 90px; }
+.active-card { background: #4a6cf7; }
+.conditions-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; margin-top: 15px; }
+.condition-item p { color: #9aa4b2; font-size: 14px; }
+.weekly-list .day-row { display: flex; justify-content: space-between; padding: 12px 0; border-bottom: 1px solid #2a3447; }
+.section-title { display: flex; justify-content: space-between; }
+.see-more { background: #4a6cf7; border: none; color: white; padding: 5px 12px; border-radius: 20px; cursor: pointer; }
